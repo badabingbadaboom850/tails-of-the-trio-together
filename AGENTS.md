@@ -1,5 +1,20 @@
 # Repository guidance for future agents
 
+## Co-op exploration prototype (2026-12-06)
+
+The isolated `feat/tails-coop-prototype` branch starts from seasonal commit
+8007203b24ffa73a1ba85c0c51a86e9ac1009d86. `src/trio_coop.c` and
+`include/trio_coop.h` expose an 80-byte RAM-only, versioned transport interface.
+The peer is a visual sprite, not a saved map object. No SaveBlock, species, item,
+map, or quest IDs are allocated or changed. `tools/coop/README.md` describes the
+exact scope and desktop mGBA setup. This is shared-world exploration only: no
+cooperative trainer battles, shared rewards, trading, browser adapter or iPhone
+release. Do not claim compatibility with LinkCable's existing SoulGold rooms.
+Separate native ABI checks, actual two-emulator TCP/WebSocket tests, and actual
+mGBA Lua-client socket tests from future phone/human playtesting. The source base
+is recovered seasonal source, not a verified reconstruction of later binary-only
+fixes. Keep ordinary branches and user saves untouched.
+
 ## Purpose and source of truth
 
 This is the user's personalized Soulgold GBA ROM hack for their wife, built on an Emerald-derived engine with Johto/Kanto maps. Do not treat it as a Nintendo DS HeartGold/SoulSilver binary-editing project, or assume Emerald's opening-route numbering describes the active story.

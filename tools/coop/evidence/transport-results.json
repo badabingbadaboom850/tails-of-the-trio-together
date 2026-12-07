@@ -1,0 +1,24 @@
+{
+  "rom_sha256": "ab0b8643823fecfb060d6cbe88d9f1c2ff0b7aebc7b0673e326b0f2cec29310c",
+  "checks": [
+    "Both ROMs boot and publish versioned bridge",
+    "Both players reach New Bark Town",
+    "Both players are free to move outside cutscenes",
+    "Two actual emulators render each other via TCP/WebSocket relay",
+    "Connecting and rendering preserve quest arrays and inventory",
+    "Partner moves using native directional input",
+    "Partner movement updates rendered sequence",
+    "Missing heartbeat removes partner after timeout",
+    "Fresh heartbeat restores partner after timeout",
+    "Native ROM rejects malformed peer state without touching saves",
+    "Valid snapshots recover after malformed input",
+    "Partner returns from native Start menu",
+    "Partner on a different map is hidden",
+    "Partner reappears on matching map",
+    "Disconnect releases partner sprite",
+    "Solo play remains available after disconnect"
+  ],
+  "count": 16,
+  "battle_coop": false,
+  "iphone_tested": false
+}

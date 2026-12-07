@@ -1,4 +1,5 @@
 #include "global.h"
+#include "trio_coop.h"
 #include "crt0.h"
 #include "malloc.h"
 #include "link.h"
@@ -114,6 +115,7 @@ void AgbMain(void)
     ResetBgs();
     SetDefaultFontsPointer();
     InitHeap(gHeap, HEAP_SIZE);
+    TrioCoop_Init();
 
     // run emulator accuracy check to block inaccurate emulators from running your hack
     if (IsInaccurateEmulator())
@@ -198,11 +200,14 @@ static void InitMainCallbacks(void)
 
 static void CallCallbacks(void)
 {
+    TrioCoop_BeforeCallbacks();
     if (gMain.callback1)
         gMain.callback1();
 
     if (gMain.callback2)
         gMain.callback2();
+
+    TrioCoop_Tick();
 }
 
 void SetMainCallback2(MainCallback callback)

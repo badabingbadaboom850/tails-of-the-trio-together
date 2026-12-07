@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Real mGBA Lua client creates an invite room",
+    "Shipped Lua clients render both players through actual sockets",
+    "Real Lua transport follows partner movement",
+    "Real Lua inbox commits are consumed by game code",
+    "Wrong-ROM Lua client makes no transport memory writes",
+    "Actual socket disconnect removes partner promptly"
+  ],
+  "count": 6
+}

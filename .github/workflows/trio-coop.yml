@@ -1,0 +1,47 @@
+name: Trio co-op prototype
+on:
+  push:
+    branches: [feat/tails-coop-prototype]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prototype:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi libpng-dev libmgba-dev lua5.4
+          python -m pip install -r tools/coop/requirements.txt
+      - name: Relay tests
+        run: python -m unittest discover -s tools/coop -p test_relay.py -v
+      - name: Build the experimental ROM
+        run: make -j2 all
+      - name: Generate exact-build client
+        run: |
+          python tools/coop/package.py Soulgold.gba Soulgold.elf coop-package
+          luac -p coop-package/trio-coop.lua
+      - name: Actual two-emulator and Lua-client tests
+        run: |
+          cc -shared -fPIC -O2 tools/coop/emulator_shim.c -o emulator_shim.so -lmgba
+          timeout 120s python tools/coop/test_emulators.py Soulgold.gba Soulgold.elf ./emulator_shim.so coop-evidence
+          timeout 120s python tools/coop/test_lua_emulators.py Soulgold.gba Soulgold.elf ./emulator_shim.so coop-package coop-evidence
+      - name: Native ABI and validation tests
+        run: make -j2 check TESTS="Trio co-op"
+      - name: Collect build and evidence
+        run: |
+          cp Soulgold.gba coop-package/Tails-of-the-Trio-Coop-Exploration.gba
+          cp tools/coop/README.md tools/coop/relay.py tools/coop/requirements.txt coop-package/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tails-trio-coop-exploration
+          path: |
+            coop-package/
+            coop-evidence/*.png
+            coop-evidence/*results.json
+          if-no-files-found: error

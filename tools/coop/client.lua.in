@@ -1,0 +1,128 @@
+-- Tails of the Trio: experimental shared-world client for desktop mGBA.
+-- Set HOST to the relay's LAN address; set ROOM to the invite to join.
+-- Use "-" to create a new room. This client does not implement co-op battles.
+local HOST, PORT, ROOM = "127.0.0.1", 4096, "-"
+local PROFILE = __PROFILE__
+
+if TrioCoopClient and TrioCoopClient.stop then TrioCoopClient.stop() end
+local state = {sock = nil, buffer = "", outgoing = "", ready = false,
+               frame = 0, lastSequence = 0, active = true, verified = false}
+TrioCoopClient = state
+
+local function hex(bytes)
+    return (bytes:gsub(".", function(c) return string.format("%02x", c:byte()) end))
+end
+
+local function headerOK()
+    return emu:read32(PROFILE.bridge) == 0x504f4354
+       and emu:read16(PROFILE.bridge + 4) == 1
+       and emu:read16(PROFILE.bridge + 6) == 80
+       and emu:read32(PROFILE.bridge + 8) == 0x08007203
+end
+
+function state.stop()
+    state.active = false
+    if state.verified and headerOK() then
+        emu:write32(PROFILE.bridge + 12, 0)
+        emu:write32(PROFILE.bridge + 40, 0)
+    end
+    if state.sock then pcall(state.sock.close, state.sock) end
+    state.sock, state.ready = nil, false
+end
+
+local function fail(reason)
+    console:error("Trio co-op: " .. reason)
+    state.stop()
+end
+
+local function flush()
+    if #state.outgoing == 0 then return end
+    local n, err = state.sock:send(state.outgoing)
+    if n and n > 0 then state.outgoing = state.outgoing:sub(n + 1)
+    elseif err and err ~= socket.ERRORS.AGAIN then fail("Connection lost") end
+end
+
+local function line(message)
+    local code = message:match("^WELCOME ([%w_-]+) [12]$")
+    if code then
+        state.ready = true
+        emu:write32(PROFILE.bridge + 12, 1)
+        console:log("Trio co-op invite: " .. code)
+        console:log("Exploration prototype connected. Story battles remain solo.")
+    elseif message == "PEER left" then
+        -- Disable now to remove the old visual on the next game tick.
+        emu:write32(PROFILE.bridge + 12, 0)
+        emu:write32(PROFILE.bridge + 40, 0)
+        console:log("Your partner disconnected. You can continue solo.")
+    elseif message == "PEER joined" then
+        emu:write32(PROFILE.bridge + 12, 1)
+        console:log("Your partner joined.")
+    elseif message:match("^ERROR ") then
+        fail(message)
+    elseif state.ready and message:match("^S [0-9a-f]+$") and #message == 50 then
+        local raw = message:sub(3)
+        -- Fixed inbox only: payload first, then its commit sequence.
+        for i = 4, 23 do
+            emu:write8(PROFILE.bridge + 40 + i, tonumber(raw:sub(i * 2 + 1, i * 2 + 2), 16))
+        end
+        local sequence = string.unpack("<I4", (raw:sub(1, 8):gsub("..", function(x) return string.char(tonumber(x, 16)) end)))
+        emu:write32(PROFILE.bridge + 40, sequence)
+    else
+        fail("Unexpected server message")
+    end
+end
+
+local function receive()
+    for _ = 1, 8 do
+        local data, err = state.sock:receive(256)
+        if not data then
+            if err and err ~= socket.ERRORS.AGAIN then fail("Connection lost") end
+            return
+        end
+        if #data == 0 then fail("Connection closed"); return end
+        state.buffer = state.buffer .. data
+        while true do
+            local split = state.buffer:find("\n", 1, true)
+            if not split then break end
+            local message = state.buffer:sub(1, split - 1):gsub("\r$", "")
+            state.buffer = state.buffer:sub(split + 1)
+            line(message)
+            if not state.active then return end
+        end
+        if #state.buffer > 256 then fail("Message too large"); return end
+    end
+end
+
+local function update()
+    if not state.active or not state.sock then return end
+    if not headerOK() then fail("ROM reset or bridge mismatch; reload this script to reconnect"); return end
+    receive()
+    if not state.active then return end
+    state.frame = state.frame + 1
+    if state.ready and state.frame % 2 == 0 and #state.outgoing == 0 then
+        local sequence = emu:read32(PROFILE.bridge + 16)
+        if sequence ~= state.lastSequence then
+            state.outgoing = "S " .. hex(emu:readRange(PROFILE.bridge + 16, 24)) .. "\n"
+            state.lastSequence = sequence
+        end
+    end
+    flush()
+end
+
+if hex(emu:checksum()) ~= PROFILE.crc32 then
+    fail("This script belongs to a different ROM build. No memory was changed.")
+elseif not headerOK() then
+    fail("Let the game finish booting, then load this script again.")
+else
+    state.verified = true
+    state.sock = socket.tcp()
+    if state.sock:connect(HOST, PORT) then
+        state.outgoing = "TCOP1 " .. PROFILE.sha256 .. " " .. ROOM .. "\n"
+        flush()
+        callbacks:add("frame", update)
+        callbacks:add("reset", state.stop)
+        callbacks:add("stop", state.stop)
+    else
+        fail("Could not reach the relay at " .. HOST .. ":" .. PORT)
+    end
+end
