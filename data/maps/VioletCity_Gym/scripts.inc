@@ -58,31 +58,19 @@ VioletCity_Gym_EventScript_Falkner_Defeated::
 	end
 
 VioletGym_Text_Falkner_Intro:
-	.string "I'm Falkner, the Violet Pokémon\n"
-	.string "Gym leader!\p"
-	.string "People say you can clip\n"
-	.string "Flying-type Pokémon's wings\p"
-	.string "with a jolt of electricity…\n"
-	.string "I won't allow such insults to bird\l"
-	.string "Pokémon!\p"
-	.string "I'll show you the real power\n"
-	.string "of the magnificent bird Pokémon!\p"
-	.string "So the legendary trio is real.\n"
-	.string "This is a sight to remember!\p"
-	.string "Riko, I see those wings.\n"
-	.string "Bijuu, keep your eyes on\p"
-	.string "the sky. Penny, a steady\n"
-	.string "heart can fly too!$"
+	.string "Falkner: Welcome, you two.\n"
+	.string "And the famous girls!\p"
+	.string "Traveling together takes\n"
+	.string "patience and trust.\p"
+	.string "I test each trainer and\n"
+	.string "their own Pokemon team.\p"
+	.string "Cheer each other on.\n"
+	.string "Then face the sky!$"
 
 VioletGym_Text_Falkner_WinLoss:
-	.string "…Darn! My dad's cherished bird\n"
-	.string "Pokémon…\p"
-	.string "All right. Take this.\p"
-	.string "It's the official Pokémon League\n"
-	.string "Zephyrbadge.\p"
-	.string "Your girls trusted every\n"
-	.string "call. That is what lifted\p"
-	.string "you above me.$"
+	.string "Your girls trusted your\n"
+	.string "calls through that match.\p"
+	.string "Take your Zephyrbadge!$"
 
 VioletGym_Text_ReceivedZephyrBadge:
 	.string "{PLAYER} received Zephyrbadge.$"
@@ -96,17 +84,12 @@ VioletGym_Text_Falkner_BadgeExplain:
 
 
 VioletGym_Text_Falkner_AfterFight:
-	.string "There are Pokémon Gyms in cities\n"
-	.string "and towns ahead.\p"
-	.string "You should test your skills at\n"
-	.string "these Gyms.\p"
-	.string "I'm going to train harder to\n"
-	.string "become the greatest bird master!\p"
-	.string "The town keeps asking\n"
-	.string "about our match. Tell\p"
-	.string "Penny she can watch the\n"
-	.string "birds here whenever she\p"
-	.string "likes.$"
+	.string "If your partner is still\n"
+	.string "battling, cheer them on.\p"
+	.string "They earn their own Badge.\n"
+	.string "Then meet outside.\p"
+	.string "Penny can watch the birds\n"
+	.string "while you plan your route.$"
 
 VioletGym_Text_Falkner_Rematch:
 	.string "Congratulations on defeating\n"
@@ -130,52 +113,48 @@ VioletGym_Text_Falkner_RematchLoss:
 	.string "a fine flock.$"
 
 VioletGym_Text_BirdKeeperRod_Seen:
-	.string "The keyword is guts!\p"
-	.string "Those here are training night and\n"
-	.string "day to become bird Pokémon masters.\p"
-	.string "Come on!$"
+	.string "Two travelers, one road!\n"
+	.string "Show me your own team.$"
 
 VioletGym_Text_BirdKeeperRod_Beaten:
 	.string "Gaaah!$"
 
 VioletGym_Text_BirdKeeperRod_After:
-	.string "Falkner's skills are for real!\p"
-	.string "Don't get cocky just because\n"
-	.string "you beat me!$"
+	.string "Falkner is just ahead.\n"
+	.string "Rest at the Center first\p"
+	.string "if you need to. A good\n"
+	.string "partner can wait!$"
 
 VioletGym_Text_BirdKeeperAbe_Seen:
-	.string "Let me see if you are good\n"
-	.string "enough to face Falkner!$"
+	.string "Your partner can cheer.\n"
+	.string "Your team takes the test!$"
 
 VioletGym_Text_BirdKeeperAbe_Beaten:
 	.string "This can't be true!$"
 
 VioletGym_Text_BirdKeeperAbe_After:
-	.string "This is pathetic, losing to some\n"
-	.string "rookie trainer…$"
+	.string "Well done! Compare notes\n"
+	.string "before you face Falkner.$"
 
 VioletGym_Text_GymGuide_Intro:
-	.string "Hey! What's up? I'm no trainer,\n"
-	.string "but I can give some advice!\p"
-	.string "Believe me! If you believe, a\n"
-	.string "championship dream can come true.\p"
-	.string "You believe? Then listen.\p"
-	.string "Falkner's ace is a bulky bird\n"
-	.string "that loves to eat Berries.\p"
-	.string "While it's not the strongest,\n"
-	.string "it can take a lot of hits.\p"
-	.string "You can hurt it with Electric \n"
-	.string "and Rock-type moves, but watch out\l"
-	.string "for Mud-Slap!\p"
-	.string "If you want more help, go visit the\n"
-	.string "Pokémon Academy.\p"
-	.string "The students there really know\n"
-	.string "their stuff!$"
+	.string "Welcome, you two! Each\n"
+	.string "trainer earns a Badge.\p"
+	.string "Falkner has three birds.\n"
+	.string "His ace holds an Oran\p"
+	.string "Berry and knows Mud-Slap.\n"
+	.string "Expect a little healing\p"
+	.string "and lowered accuracy.\n"
+	.string "Electric or Rock moves\p"
+	.string "help, but healthy teams\n"
+	.string "and good switches help.\p"
+	.string "Visit the Pokemon Academy\n"
+	.string "if you want more advice.$"
 
 VioletGym_Text_GymGuide_Win:
-	.string "Nice battle! Keep it up,\n"
-	.string "and you'll be the Champ in no\l"
-	.string "time at all!$"
+	.string "A Badge for your own\n"
+	.string "record, a memory for two.\p"
+	.string "Meet outside when your\n"
+	.string "partner is ready!$"
 
 VioletCity_Gym_EventScript_Statue::
 	lock

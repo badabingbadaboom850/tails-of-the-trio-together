@@ -66,9 +66,12 @@ Route31_EventScript_BijuuCaught::
 	end
 
 Route31_Text_BijuuAppears:
-	.string "The shy cat copies your steps.\p"
-	.string "She steps close, watching you\n"
-	.string "with bright, curious eyes.$"
+	.string "Bijuu leans toward you.\n"
+	.string "Time to invite her along!\p"
+	.string "Keep a Poke Ball ready.\n"
+	.string "Your partner recruits her\p"
+	.string "for their own team, too.\n"
+	.string "No sister left behind!$"
 
 Route31_Text_BijuuTooShy:
 	.string "A shy cat watches from the\n"
@@ -79,9 +82,12 @@ Route31_Text_BijuuTooShy:
 	.string "Poke Balls.$"
 
 Route31_Text_BijuuCaught:
-	.string "Bijuu trusts you enough to stay.\p"
-	.string "She was sent to a PC Box if your\n"
-	.string "party was full.$"
+	.string "Bijuu found her people.\n"
+	.string "The trio is together!\p"
+	.string "If your party was full,\n"
+	.string "she is waiting in the PC.\p"
+	.string "Meet your partner before\n"
+	.string "heading west to Violet.$"
 
 Route31_OnTransition: 
 	callnative SetTimeBasedEncounters
@@ -335,20 +341,25 @@ Route31_Expert_Text_4:
 	.string "Take this for your victory.$"
 
 Route31_Text_BijuuSpotted:
-	.string "Wait... is that Bijuu?\p"
-	.string "She darts away!$"
+	.string "Those ears... Bijuu!\p"
+	.string "She looks at both of you,\n"
+	.string "then trots up the path.$"
 
 Route31_Text_BijuuRun1:
-	.string "Bijuu glances back, then races\n"
-	.string "farther along the path!$"
+	.string "Bijuu looks back. Are both\n"
+	.string "her people following?\p"
+	.string "Apparently this reunion\n"
+	.string "requires a little walk.$"
 
 Route31_Text_BijuuRun2:
-	.string "You catch up, but Bijuu darts\n"
-	.string "away again!$"
+	.string "You catch up. Bijuu moves\n"
+	.string "just a little farther.\p"
+	.string "Riko has opinions about\n"
+	.string "who is leading this trip.$"
 
 Route31_Text_BijuuRun3:
-	.string "Bijuu finally stops and turns to\n"
-	.string "face you!$"
+	.string "Bijuu stops at last.\n"
+	.string "Both her people made it.$"
 
 Route31_Movement_BijuuRun1:
 	walk_fast_right

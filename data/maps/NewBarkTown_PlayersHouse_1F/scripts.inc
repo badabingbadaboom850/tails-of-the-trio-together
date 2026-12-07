@@ -377,10 +377,12 @@ NewBarkTown_PlayersHouse_1F_Family_Early:
 	return
 
 NewBarkTown_PlayersHouse_1F_Text_Family_Early:
-	.string "Mom: Susan says Greg has\n"
-	.string "been hiding behind doors\p"
-	.string "again. Tell him Penny gets\n"
-	.string "the sunny spot, not him.$"
+	.string "Mom: You two take care\n"
+	.string "of each other out there.\p"
+	.string "Riko will set the agenda.\n"
+	.string "Penny gets the sunny spot.\p"
+	.string "And if you find Bijuu,\n"
+	.string "tell her dinner is ready!$"
 
 
 

@@ -322,7 +322,7 @@ NewBarkTown_Lab_EventScript_TriggerAideGivePotion::
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 	msgbox NewBarkTown_Lab_Text_AideGivePotion, MSGBOX_DEFAULT
 	closemessage
-	giveitem ITEM_POTION
+	giveitem ITEM_POTION, 3
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setvar VAR_NEWBARKTOWN_LABSTATE, 3
 	closemessage
@@ -690,8 +690,8 @@ NewBarkTown_Lab_Text_StarterCaseWrongSide:
 	.string "from this side!$"
 
 NewBarkTown_Lab_Text_ElmAccepted:
-	.string "Thanks, {PLAYER}!\n"
-	.string "You're a great help!$"
+	.string "Thanks! You two make a\n"
+	.string "wonderful research team.$"
 
 NewBarkTown_Lab_Text_ElmRefused:
 	.string "But… Please, I need your\n"
@@ -711,27 +711,22 @@ NewBarkTown_Lab_Text_ElmGotAnEmail:
 	.string "Okay…$"
 
 NewBarkTown_Lab_Text_ElmMissionFromMrPokemon:
-	.string "Hey, listen.\p"
-	.string "I have an acquaintance called\n"
-	.string "Mr. Pokémon.\p"
-	.string "He keeps finding weird things and\n"
-	.string "raving about his discoveries.\p"
-	.string "Anyway, I just got an e-mail\n"
-	.string "from him saying that this\l"
-	.string "time it's real.\p"
-	.string "It is intriguing, but we're\n"
-	.string "busy with our Pokémon research...\p"
-	.string "Wait!\n"
-	.string "I know!\p"
-	.string "{PLAYER}, can you go in our\n"
-	.string "place?$"
+	.string "Elm: Mr. Pokemon found\n"
+	.string "something unusual again.\p"
+	.string "Could you two visit him?\n"
+	.string "Go west to Cherrygrove,\p"
+	.string "then north along Route 30.\n"
+	.string "His house is at the end.\p"
+	.string "A walk, a mystery, and\n"
+	.string "time with the girls!$"
 
 NewBarkTown_Lab_Text_ElmChooseAPokemon:
-	.string "I want you to raise one of\n"
-	.string "the Pokémon contained in this case.\p"
-	.string "You'll be that Pokémon's\n"
-	.string "first partner, {PLAYER}!\p"
-	.string "Go on. Pick one!$"
+	.string "Choose a Pokemon from\n"
+	.string "the case for your team.\p"
+	.string "You and your partner can\n"
+	.string "pick different starters.\p"
+	.string "Riko and Penny will show\n"
+	.string "the newcomer the ropes!$"
 
 NewBarkTown_Lab_Text_ElmWhereGoing:
 	.string "Elm: Wait! Where are you\n"
@@ -971,8 +966,10 @@ NewBarkTown_Lab_Text_LabMonEgg:
 	.string "studied by Prof. Elm.$"
 
 NewBarkTown_Lab_Text_AideGivePotion:
-	.string "{PLAYER}, I want you to have\n"
-	.string "this for your errand.$"
+	.string "Potions for the road.\n"
+	.string "For your own team!\p"
+	.string "Take breaks together.\n"
+	.string "The errand can wait.$"
 
 NewBarkTown_Lab_Text_AideAlwaysBusy:
 	.string "Some folks say Riko, Penny, and\n"
@@ -983,13 +980,14 @@ NewBarkTown_Lab_Text_AideAlwaysBusy:
 	.string "we're always busy.$"
 
 NewBarkTown_Lab_Text_AideSave:
-	.string "I've heard a few stories about\n"
-	.string "Riko, Penny, and Bijuu turning up\p"
-	.string "nearby. Anyway, save regularly!\p"
-	.string "Don't forget to save your game\n"
-	.string "regularly!\p"
-	.string "Press the Start button, then\n"
-	.string "Save the game!$"
+	.string "Keep your own adventure\n"
+	.string "record as you travel.\p"
+	.string "Your partner keeps theirs,\n"
+	.string "including their Badges.\p"
+	.string "Meet outside after a\n"
+	.string "battle or a long chat.\p"
+	.string "The girls will wait for\n"
+	.string "both their people!$"
 
 NewBarkTown_Lab_Text_AideTheftTestimony:
 	.string "There was a loud noise\n"

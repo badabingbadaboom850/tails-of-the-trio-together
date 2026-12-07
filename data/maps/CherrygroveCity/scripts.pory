@@ -339,23 +339,20 @@ CherryGroveCity_Silver_AfterBattle::
 	end
 
 CherrygroveCity_Text_GuideGentIntro:
-	.string "You're a rookie trainer,\n"
-	.string "aren't you? I can tell!\p"
-	.string "That's Ok! Everyone is a\n"
-	.string "rookie at some point!\p"
-	.string "If you'd like, I can teach\n"
-	.string "you a few things.$"
+	.string "Two new travelers! And\n"
+	.string "such excellent company.\p"
+	.string "Would you like a little\n"
+	.string "tour before you head on?$"
 
 CherrygroveCity_Text_GuideGentTourStart:
 	.string "Ok, then!\n"
 	.string "Follow me!$"
 
 CherrygroveCity_Text_GuideGentPokecenter:
-	.string "This is a Pokémon Center.\p"
-	.string "They heal your Pokémon in no\n"
-	.string "time at all.\p"
-	.string "You'll be relying on them a lot,\n"
-	.string "so you better learn about them.$"
+	.string "This is a Pokemon Center.\n"
+	.string "Healing is always free.\p"
+	.string "A fine place to rest your\n"
+	.string "teams and meet up again.$"
 
 CherrygroveCity_Text_GuideGentMart:
 	.string "This is a Pokémon Mart.\p"
@@ -363,13 +360,14 @@ CherrygroveCity_Text_GuideGentMart:
 	.string "Pokémon and other useful items.$"
 
 CherrygroveCity_Text_GuideGentRoute30:
-	.string "Route 30 is out this way.\p"
-	.string "Trainers will battle their\n"
-	.string "prized Pokemon there.\p"
-	.string "One trainer saw three rare\n"
-	.string "Pokemon on Route 31.\p"
-	.string "A shy cat was with them.\n"
-	.string "Then they all slipped away.$"
+	.string "Route 30 runs north.\n"
+	.string "Mr. Pokemon lives beyond.\p"
+	.string "A cat on Route 31 keeps\n"
+	.string "watching passing couples.\p"
+	.string "Cream fur. Dark ears.\n"
+	.string "Rather judgmental eyes.\p"
+	.string "Does that sound like\n"
+	.string "someone you two know?$"
 
 
 
@@ -387,10 +385,10 @@ CherrygroveCity_Text_GuideGentMap:
 	.string "I wish you luck on your journey!$"
 
 CherrygroveCity_Text_GuideGentDecline:
-	.string "Oh… It's something I enjoy\n"
-	.string "doing…\p"
-	.string "Fine. Come see me whenever\n"
-	.string "you like.$"
+	.string "Of course! Explore at\n"
+	.string "your own pace together.\p"
+	.string "Come back if either of\n"
+	.string "you would like directions.$"
 
 CherrygroveCity_Text_RivalSeen:
 	.string "… … … … … … … …\p"

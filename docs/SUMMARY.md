@@ -1,5 +1,7 @@
 # Summary
 
+- [Tails Together: duo opening](tails_together_opening.md)
+
 - [README](./README.md)
 - [FEATURES](./FEATURES.md)
 - [Riko in-game implementation and evolution](riko_in_game_implementation_and_evolution.md)

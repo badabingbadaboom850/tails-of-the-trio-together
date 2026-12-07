@@ -1,5 +1,28 @@
 # Repository guidance for future agents
 
+## Together opening campaign (2026-12-06)
+
+The user requested a separate repository for a duo-oriented GBA campaign. The
+opening branch starts at co-op source 3e7927e3, not the original gameplay head.
+See docs/tails_together_opening.md for scope and phone-app release boundaries.
+The user confirmed the separately hosted browser prototype works on both phones.
+That does not verify this new campaign ROM in the phone app; the app still pins
+the earlier ROM hash. Do not replace its game, rooms or save namespace implicitly.
+
+First pass: 36 dialogue entries across seven early maps, the one-time aide gift
+increased to three Potions, and five Normal trainer records adjusted. Keep the
+three-Fidough rival gag, female girls, separate player progression, original
+Badges/rewards/loss handling, Hard mode and bridge ABI. Pory regeneration can
+move top-level Cherrygrove blocks after raw blocks without changing behavior.
+The scoped audit compares instructions and fallthrough per label, unchanged
+map objects and protected source. The baseline tracked map_groups.h was missing
+the five existing seasonal constants; regenerate it from unchanged map_groups.json
+before rebuilding. Existing IDs remain unchanged; do not remove seasonal maps.
+
+The candidate ROM compiled, the opening source audit and docs check passed,
+and all 16 actual two-emulator TCP/WebSocket bridge checks passed. A fresh-story
+playthrough of the rewritten dialogue and adjusted battles remains unverified.
+
 ## Co-op exploration prototype (2026-12-06)
 
 The isolated `feat/tails-coop-prototype` branch starts from seasonal commit

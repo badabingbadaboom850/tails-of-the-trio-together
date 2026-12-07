@@ -186,15 +186,20 @@ Route29_Text_OldManDeclined:
 	.string "Pokémon.$"
 
 Route29_Text_Youngster:
-	.string "Yo. How are your Pokémon?\p"
-	.string "If they're weak and not ready\n"
-	.string "for battle, keep out of the grass.$"
+	.string "You two heading west?\n"
+	.string "Cherrygrove is that way.\p"
+	.string "If a team is tired, rest\n"
+	.string "before the next patch of\p"
+	.string "grass. Taking a break\n"
+	.string "together counts as a plan!$"
 
 Route29_Text_Lass:
-	.string "See those ledges?\n"
-	.string "It's scary to jump off them.\p"
-	.string "But you can go to New Bark\n"
-	.string "without walking through the grass.$"
+	.string "These ledges are one-way.\n"
+	.string "Hop south to head home.\p"
+	.string "If you get separated,\n"
+	.string "meet by the town sign.\p"
+	.string "Penny checked the route.\n"
+	.string "Very thorough. Very long.$"
 
 Route29_Text_Girl:
 	.string "I wanted to take a break,\n"
@@ -296,14 +301,6 @@ Route29_Text_GregAlreadyPaid:
 	.string "whole prize budget.$"
 
 
-Route29ExNightNpc::
-	msgbox Route29ExNightNpc_Text_0, MSGBOX_NPC
-	return
-
-
-Route29ExNightNpc_Text_0:
-	.string "I'm checking my Pokégear for a map\n"
-	.string "to see where I am going!$"
 
 Route29_EventScript_AuntSusan_Family_Champion:
 	msgbox Route29_EventScript_AuntSusan_Family_Text_Champion, MSGBOX_DEFAULT
@@ -402,4 +399,11 @@ Route29_Text_GregGoldenrod:
 	.string "battle. My eyes are just\n"
 	.string "sweating.$"
 
+Route29ExNightNpc::
+	msgbox Route29ExNightNpc_Text_0, MSGBOX_NPC
+	return
 
+
+Route29ExNightNpc_Text_0:
+	.string "I'm checking my Pokégear for a map\n"
+	.string "to see where I am going!$"

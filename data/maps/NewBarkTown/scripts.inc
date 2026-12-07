@@ -336,8 +336,8 @@ NewBarkTown_Text_Silver2:
 
 NewBarkTown_Text_Sign:
 	.string "New Bark Town\p"
-	.string "The Town Where the Winds of\n"
-	.string "a New Beginning Blow$"
+	.string "Two trainers. Three girls.\n"
+	.string "One new beginning.$"
 
 NewBarkTown_EventScript_PlayersHouseMailbox::
 	lockall
@@ -672,39 +672,32 @@ NewBarkTown_EventScript_RivalBattle_Movement_6:
 	step_end
 
 NewBarkTown_EventScript_RivalBattle_Text_0:
-	.string "{PLAYER}!$"
+	.string "There you two are!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_1:
 	.string "So you picked...\n"
 	.string "a {STR_VAR_1}!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_2:
-	.string "That's a cute Pokémon you have!$"
+	.string "Riko and Penny brought\nboth their people along!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_3:
-	.string "When you walk with it, it'll become\n"
-	.string "more friendly!$"
+	.string "Walk together and let the\ngirls set the pace.$"
 
 NewBarkTown_EventScript_RivalBattle_Text_4:
-	.string "You should turn around and talk to it\n"
-	.string "sometimes, too.$"
+	.string "Talk to your follower too.\nPenny loves a check-in.$"
 
 NewBarkTown_EventScript_RivalBattle_Text_5:
-	.string "Hey, why don't we have a battle?\n"
-	.string "That's what trainers usually do when\l"
-	.string "they meet!$"
+	.string "A little warm-up first?\pI brought three Fidough.\nPenny has a fan club!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_6:
-	.string "You did really well, {PLAYER}!$"
+	.string "That was a lovely start!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_7:
-	.string "That was really fun, and both of our\n"
-	.string "Pokémon did their best!$"
+	.string "Win or lose, the girls\ngave it their best.\pAll rested now! Your\npartner can catch up here.$"
 
 NewBarkTown_EventScript_RivalBattle_Text_8:
-	.string "You got a task from Elm right?\n"
-	.string "I'll leave you to it then.\l"
-	.string "See ya!$"
+	.string "Elm needs your help.\nGo see him at the lab.\pThen meet in Cherrygrove.\nI bet Bijuu is up ahead!$"
 
 RivalsMailbox_Text_0:
 	.string "Crystal's house$"

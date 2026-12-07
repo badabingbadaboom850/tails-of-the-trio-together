@@ -339,23 +339,20 @@ CherryGroveCity_Silver_AfterBattle::
 	end
 
 CherrygroveCity_Text_GuideGentIntro:
-	.string "You're a rookie trainer,\n"
-	.string "aren't you? I can tell!\p"
-	.string "That's Ok! Everyone is a\n"
-	.string "rookie at some point!\p"
-	.string "If you'd like, I can teach\n"
-	.string "you a few things.$"
+	.string "Two new travelers! And\n"
+	.string "such excellent company.\p"
+	.string "Would you like a little\n"
+	.string "tour before you head on?$"
 
 CherrygroveCity_Text_GuideGentTourStart:
 	.string "Ok, then!\n"
 	.string "Follow me!$"
 
 CherrygroveCity_Text_GuideGentPokecenter:
-	.string "This is a Pokémon Center.\p"
-	.string "They heal your Pokémon in no\n"
-	.string "time at all.\p"
-	.string "You'll be relying on them a lot,\n"
-	.string "so you better learn about them.$"
+	.string "This is a Pokemon Center.\n"
+	.string "Healing is always free.\p"
+	.string "A fine place to rest your\n"
+	.string "teams and meet up again.$"
 
 CherrygroveCity_Text_GuideGentMart:
 	.string "This is a Pokémon Mart.\p"
@@ -363,13 +360,14 @@ CherrygroveCity_Text_GuideGentMart:
 	.string "Pokémon and other useful items.$"
 
 CherrygroveCity_Text_GuideGentRoute30:
-	.string "Route 30 is out this way.\p"
-	.string "Trainers will battle their\n"
-	.string "prized Pokemon there.\p"
-	.string "One trainer saw three rare\n"
-	.string "Pokemon on Route 31.\p"
-	.string "A shy cat was with them.\n"
-	.string "Then they all slipped away.$"
+	.string "Route 30 runs north.\n"
+	.string "Mr. Pokemon lives beyond.\p"
+	.string "A cat on Route 31 keeps\n"
+	.string "watching passing couples.\p"
+	.string "Cream fur. Dark ears.\n"
+	.string "Rather judgmental eyes.\p"
+	.string "Does that sound like\n"
+	.string "someone you two know?$"
 
 
 
@@ -387,10 +385,10 @@ CherrygroveCity_Text_GuideGentMap:
 	.string "I wish you luck on your journey!$"
 
 CherrygroveCity_Text_GuideGentDecline:
-	.string "Oh… It's something I enjoy\n"
-	.string "doing…\p"
-	.string "Fine. Come see me whenever\n"
-	.string "you like.$"
+	.string "Of course! Explore at\n"
+	.string "your own pace together.\p"
+	.string "Come back if either of\n"
+	.string "you would like directions.$"
 
 CherrygroveCity_Text_RivalSeen:
 	.string "… … … … … … … …\p"
@@ -710,7 +708,6 @@ CherryGroveCity_Movement_Silver_Leave2:
 	walk_fast_left
 	walk_fast_left
 	step_end
-
 CherrygroveCity_EventScript_Caleb::
 	lock
 	faceplayer
@@ -775,238 +772,6 @@ CherrygroveCity_Text_GregAlreadyPaid:
 	.string "heard. Great.$"
 
 
-Cherrygrove_FadedSign::
-	msgbox Cherrygrove_FadedSign_Text_0, MSGBOX_SIGN
-	return
-
-
-Cherrygrove_DarkraiEventDoor::
-	lock
-	getcaughtmon SPECIES_DARKRAI
-	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 4
-	goto_if_eq Cherrygrove_DarkraiEventDoor_2
-	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 5
-	goto_if_ge Cherrygrove_DarkraiEventDoor_7
-Cherrygrove_DarkraiEventDoor_3:
-	msgbox Cherrygrove_DarkraiEventDoor_Text_7
-	release
-	end
-
-Cherrygrove_DarkraiEventDoor_2:
-	msgbox Cherrygrove_DarkraiEventDoor_Text_0
-	checkspecies SPECIES_CRESSELIA
-	compare VAR_RESULT, FALSE
-	goto_if_eq Cherrygrove_DarkraiEventDoor_12
-	msgbox Cherrygrove_DarkraiEventDoor_Text_2
-	dynmultichoice 20, 8, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, Cherrygrove_DarkraiEventDoor_Text_3, Cherrygrove_DarkraiEventDoor_Text_4
-	compare VAR_RESULT, 1
-	goto_if_eq Cherrygrove_DarkraiEventDoor_14
-	msgbox Cherrygrove_DarkraiEventDoor_Text_6
-	release
-	end
-
-Cherrygrove_DarkraiEventDoor_6:
-	compare VAR_RESULT, FALSE
-	goto_if_eq Cherrygrove_DarkraiEventDoor_2
-	goto Cherrygrove_DarkraiEventDoor_3
-
-Cherrygrove_DarkraiEventDoor_7:
-	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 10
-	goto_if_le Cherrygrove_DarkraiEventDoor_6
-	goto Cherrygrove_DarkraiEventDoor_3
-
-Cherrygrove_DarkraiEventDoor_12:
-	msgbox Cherrygrove_DarkraiEventDoor_Text_1
-	release
-	end
-
-Cherrygrove_DarkraiEventDoor_14:
-	msgbox Cherrygrove_DarkraiEventDoor_Text_5
-	closemessage
-	compare VAR_DARKRAI_INN_PROGRESS, 2
-	goto_if_ge Cherrygrove_DarkraiEventDoor_18
-	warpwhitefade MAP_DARKRAI_INN1, 1
-Cherrygrove_DarkraiEventDoor_17:
-	waitstate
-	end
-
-Cherrygrove_DarkraiEventDoor_18:
-	warpwhitefade MAP_DARKRAI_INN1RUINED, 28, 18
-	goto Cherrygrove_DarkraiEventDoor_17
-
-
-Cherrygrove_Littlegirl::
-	lock
-	faceplayer
-	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 5
-	goto_if_eq Cherrygrove_Littlegirl_2
-	msgbox Cherrygrove_Littlegirl_Text_1
-	release
-	end
-
-Cherrygrove_Littlegirl_2:
-	msgbox Cherrygrove_Littlegirl_Text_0
-	release
-	end
-
-
-Cherrygrove_Zigzagoon::
-	lock
-	faceplayer
-	playmoncry SPECIES_ZIGZAGOON_GALAR, CRY_MODE_NORMAL
-	msgbox Cherrygrove_Zigzagoon_Text_0
-	release
-	end
-
-
-Cherrygrove_Rattata::
-	lock
-	faceplayer
-	playmoncry SPECIES_RATTATA_ALOLA, CRY_MODE_NORMAL
-	msgbox Cherrygrove_Rattata_Text_0
-	release
-	end
-
-
-Cherrygrove_FriendlyTrader::
-	lock
-	faceplayer
-	goto_if_set FLAG_PICKED_ZIGZAGOON, Cherrygrove_FriendlyTrader_2
-	goto_if_set FLAG_PICKED_RATTATA, Cherrygrove_FriendlyTrader_2
-	goto_if_set FLAG_RECEIVED_FIRST_BALLS, Cherrygrove_FriendlyTrader_7
-	msgbox Cherrygrove_FriendlyTrader_Text_7
-	release
-	end
-
-Cherrygrove_FriendlyTrader_2:
-	msgbox Cherrygrove_FriendlyTrader_Text_0
-	release
-	end
-
-	release
-	end
-
-Cherrygrove_FriendlyTrader_7:
-	msgbox Cherrygrove_FriendlyTrader_Text_1
-	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Cherrygrove_FriendlyTrader_Text_2, Cherrygrove_FriendlyTrader_Text_3, Cherrygrove_FriendlyTrader_Text_4
-	switch VAR_RESULT
-	case 0, Cherrygrove_FriendlyTrader_11
-	case 1, Cherrygrove_FriendlyTrader_12
-	msgbox Cherrygrove_FriendlyTrader_Text_6
-	release
-	end
-
-Cherrygrove_FriendlyTrader_11:
-	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_ZIGZAGOON_GALAR
-	bufferspeciesname STR_VAR_1, SPECIES_ZIGZAGOON_GALAR
-	givemon SPECIES_ZIGZAGOON_GALAR, 5
-	showgivemonpic 10, 3
-	removeobject LOCALID_CHERRY_ZIGZAGOON
-	call Common_EventScript_GiftMon
-	hidemonpic
-	bufferspeciesname STR_VAR_1, SPECIES_ZIGZAGOON_GALAR
-	msgbox Cherrygrove_FriendlyTrader_Text_5
-	release
-	end
-
-Cherrygrove_FriendlyTrader_12:
-	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_RATTATA_ALOLA
-	bufferspeciesname STR_VAR_1, SPECIES_RATTATA_ALOLA
-	givemon SPECIES_RATTATA_ALOLA, 5
-	showgivemonpic 10, 3
-	removeobject LOCALID_CHERRY_RATTATA
-	call Common_EventScript_GiftMon
-	hidemonpic
-	bufferspeciesname STR_VAR_1, SPECIES_RATTATA_ALOLA
-	msgbox Cherrygrove_FriendlyTrader_Text_5
-	release
-	end
-
-
-Cherrygrove_FadedSign_Text_0:
-	.string "Cherrygrove inn...\n"
-	.string "The text is too faded to read.$"
-
-Cherrygrove_DarkraiEventDoor_Text_0:
-	.string "Darkrai might be residing in this \n"
-	.string "old inn.\p"
-	.string "It would be best to prepare for\n"
-	.string "anything.$"
-
-Cherrygrove_DarkraiEventDoor_Text_1:
-	.string "You should also bring Cresselia with \n"
-	.string "you.$"
-
-Cherrygrove_DarkraiEventDoor_Text_2:
-	.string "Are you absolutely sure you are ready?$"
-
-Cherrygrove_DarkraiEventDoor_Text_3:
-	.string "Prepare first$"
-
-Cherrygrove_DarkraiEventDoor_Text_4:
-	.string "Go in$"
-
-Cherrygrove_DarkraiEventDoor_Text_5:
-	.string "You grab the door handle and-$"
-
-Cherrygrove_DarkraiEventDoor_Text_6:
-	.string "Best to prepare first.$"
-
-Cherrygrove_DarkraiEventDoor_Text_7:
-	.string "The door won't budge. It seems\n"
-	.string "to be stuck.$"
-
-Cherrygrove_Littlegirl_Text_0:
-	.string "I saw you dozing off in front of the\n"
-	.string "old inn's door. Are you okay?$"
-
-Cherrygrove_Littlegirl_Text_1:
-	.string "That inn... I don't think it\n"
-	.string "has ever been open. My mom said it was\l"
-	.string "abandoned even in her youth.$"
-
-Cherrygrove_Zigzagoon_Text_0:
-	.string "Zig!$"
-
-Cherrygrove_Rattata_Text_0:
-	.string "Rat!$"
-
-Cherrygrove_FriendlyTrader_Text_0:
-	.string "Hi! Has my Pokémon been helpful?$"
-
-Cherrygrove_FriendlyTrader_Text_1:
-	.string "Hello! Are you a new trainer per chance?\p"
-	.string "Listen, I received two exotic Pokémon\n"
-	.string "as a gift from my uncle in the Safari\l"
-	.string "Zone, but I can't keep both. \p"
-	.string "Would you be willing to take one of \n"
-	.string "them with you?\p"
-	.string "I'm sure either one would love to go on\n"
-	.string "an adventure with you!$"
-
-Cherrygrove_FriendlyTrader_Text_2:
-	.string "Zigzagoon$"
-
-Cherrygrove_FriendlyTrader_Text_3:
-	.string "Rattata$"
-
-Cherrygrove_FriendlyTrader_Text_4:
-	.string "No thanks$"
-
-Cherrygrove_FriendlyTrader_Text_5:
-	.string "Take good care of my {STR_VAR_1}!\p"
-	.string "Say hi to my uncle, Baoba if you are\n"
-	.string "ever visiting the Safari Zone!$"
-
-Cherrygrove_FriendlyTrader_Text_6:
-	.string "Oh... That's a shame...$"
-
-Cherrygrove_FriendlyTrader_Text_7:
-	.string "Hey! Can I ask you a favour? \p"
-	.string "Wait... You don't have any\n"
-	.string "Poké Balls...\p"
-	.string "Sorry,\n"
-	.string "I thought you were a trainer.$"
 
 CherrygroveCity_EventScript_Caleb_Family_Champion:
 	msgbox CherrygroveCity_EventScript_Caleb_Family_Text_Champion, MSGBOX_DEFAULT
@@ -1383,3 +1148,236 @@ CherryGroveCity_Text_ScrapbookCelestialPage:
 	.string "She still wanted treats.\n"
 	.string "Riko and Penny were not\p"
 	.string "surprised.$"
+
+Cherrygrove_FadedSign::
+	msgbox Cherrygrove_FadedSign_Text_0, MSGBOX_SIGN
+	return
+
+
+Cherrygrove_DarkraiEventDoor::
+	lock
+	getcaughtmon SPECIES_DARKRAI
+	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 4
+	goto_if_eq Cherrygrove_DarkraiEventDoor_2
+	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 5
+	goto_if_ge Cherrygrove_DarkraiEventDoor_7
+Cherrygrove_DarkraiEventDoor_3:
+	msgbox Cherrygrove_DarkraiEventDoor_Text_7
+	release
+	end
+
+Cherrygrove_DarkraiEventDoor_2:
+	msgbox Cherrygrove_DarkraiEventDoor_Text_0
+	checkspecies SPECIES_CRESSELIA
+	compare VAR_RESULT, FALSE
+	goto_if_eq Cherrygrove_DarkraiEventDoor_12
+	msgbox Cherrygrove_DarkraiEventDoor_Text_2
+	dynmultichoice 20, 8, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, Cherrygrove_DarkraiEventDoor_Text_3, Cherrygrove_DarkraiEventDoor_Text_4
+	compare VAR_RESULT, 1
+	goto_if_eq Cherrygrove_DarkraiEventDoor_14
+	msgbox Cherrygrove_DarkraiEventDoor_Text_6
+	release
+	end
+
+Cherrygrove_DarkraiEventDoor_6:
+	compare VAR_RESULT, FALSE
+	goto_if_eq Cherrygrove_DarkraiEventDoor_2
+	goto Cherrygrove_DarkraiEventDoor_3
+
+Cherrygrove_DarkraiEventDoor_7:
+	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 10
+	goto_if_le Cherrygrove_DarkraiEventDoor_6
+	goto Cherrygrove_DarkraiEventDoor_3
+
+Cherrygrove_DarkraiEventDoor_12:
+	msgbox Cherrygrove_DarkraiEventDoor_Text_1
+	release
+	end
+
+Cherrygrove_DarkraiEventDoor_14:
+	msgbox Cherrygrove_DarkraiEventDoor_Text_5
+	closemessage
+	compare VAR_DARKRAI_INN_PROGRESS, 2
+	goto_if_ge Cherrygrove_DarkraiEventDoor_18
+	warpwhitefade MAP_DARKRAI_INN1, 1
+Cherrygrove_DarkraiEventDoor_17:
+	waitstate
+	end
+
+Cherrygrove_DarkraiEventDoor_18:
+	warpwhitefade MAP_DARKRAI_INN1RUINED, 28, 18
+	goto Cherrygrove_DarkraiEventDoor_17
+
+
+Cherrygrove_Littlegirl::
+	lock
+	faceplayer
+	compare VAR_POSTGAME_RIVAL_LEGENDARYQ, 5
+	goto_if_eq Cherrygrove_Littlegirl_2
+	msgbox Cherrygrove_Littlegirl_Text_1
+	release
+	end
+
+Cherrygrove_Littlegirl_2:
+	msgbox Cherrygrove_Littlegirl_Text_0
+	release
+	end
+
+
+Cherrygrove_Zigzagoon::
+	lock
+	faceplayer
+	playmoncry SPECIES_ZIGZAGOON_GALAR, CRY_MODE_NORMAL
+	msgbox Cherrygrove_Zigzagoon_Text_0
+	release
+	end
+
+
+Cherrygrove_Rattata::
+	lock
+	faceplayer
+	playmoncry SPECIES_RATTATA_ALOLA, CRY_MODE_NORMAL
+	msgbox Cherrygrove_Rattata_Text_0
+	release
+	end
+
+
+Cherrygrove_FriendlyTrader::
+	lock
+	faceplayer
+	goto_if_set FLAG_PICKED_ZIGZAGOON, Cherrygrove_FriendlyTrader_2
+	goto_if_set FLAG_PICKED_RATTATA, Cherrygrove_FriendlyTrader_2
+	goto_if_set FLAG_RECEIVED_FIRST_BALLS, Cherrygrove_FriendlyTrader_7
+	msgbox Cherrygrove_FriendlyTrader_Text_7
+	release
+	end
+
+Cherrygrove_FriendlyTrader_2:
+	msgbox Cherrygrove_FriendlyTrader_Text_0
+	release
+	end
+
+	release
+	end
+
+Cherrygrove_FriendlyTrader_7:
+	msgbox Cherrygrove_FriendlyTrader_Text_1
+	dynmultichoice 0, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Cherrygrove_FriendlyTrader_Text_2, Cherrygrove_FriendlyTrader_Text_3, Cherrygrove_FriendlyTrader_Text_4
+	switch VAR_RESULT
+	case 0, Cherrygrove_FriendlyTrader_11
+	case 1, Cherrygrove_FriendlyTrader_12
+	msgbox Cherrygrove_FriendlyTrader_Text_6
+	release
+	end
+
+Cherrygrove_FriendlyTrader_11:
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_ZIGZAGOON_GALAR
+	bufferspeciesname STR_VAR_1, SPECIES_ZIGZAGOON_GALAR
+	givemon SPECIES_ZIGZAGOON_GALAR, 5
+	showgivemonpic 10, 3
+	removeobject LOCALID_CHERRY_ZIGZAGOON
+	call Common_EventScript_GiftMon
+	hidemonpic
+	bufferspeciesname STR_VAR_1, SPECIES_ZIGZAGOON_GALAR
+	msgbox Cherrygrove_FriendlyTrader_Text_5
+	release
+	end
+
+Cherrygrove_FriendlyTrader_12:
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_RATTATA_ALOLA
+	bufferspeciesname STR_VAR_1, SPECIES_RATTATA_ALOLA
+	givemon SPECIES_RATTATA_ALOLA, 5
+	showgivemonpic 10, 3
+	removeobject LOCALID_CHERRY_RATTATA
+	call Common_EventScript_GiftMon
+	hidemonpic
+	bufferspeciesname STR_VAR_1, SPECIES_RATTATA_ALOLA
+	msgbox Cherrygrove_FriendlyTrader_Text_5
+	release
+	end
+
+
+Cherrygrove_FadedSign_Text_0:
+	.string "Cherrygrove inn...\n"
+	.string "The text is too faded to read.$"
+
+Cherrygrove_DarkraiEventDoor_Text_0:
+	.string "Darkrai might be residing in this \n"
+	.string "old inn.\p"
+	.string "It would be best to prepare for\n"
+	.string "anything.$"
+
+Cherrygrove_DarkraiEventDoor_Text_1:
+	.string "You should also bring Cresselia with \n"
+	.string "you.$"
+
+Cherrygrove_DarkraiEventDoor_Text_2:
+	.string "Are you absolutely sure you are ready?$"
+
+Cherrygrove_DarkraiEventDoor_Text_3:
+	.string "Prepare first$"
+
+Cherrygrove_DarkraiEventDoor_Text_4:
+	.string "Go in$"
+
+Cherrygrove_DarkraiEventDoor_Text_5:
+	.string "You grab the door handle and-$"
+
+Cherrygrove_DarkraiEventDoor_Text_6:
+	.string "Best to prepare first.$"
+
+Cherrygrove_DarkraiEventDoor_Text_7:
+	.string "The door won't budge. It seems\n"
+	.string "to be stuck.$"
+
+Cherrygrove_Littlegirl_Text_0:
+	.string "I saw you dozing off in front of the\n"
+	.string "old inn's door. Are you okay?$"
+
+Cherrygrove_Littlegirl_Text_1:
+	.string "That inn... I don't think it\n"
+	.string "has ever been open. My mom said it was\l"
+	.string "abandoned even in her youth.$"
+
+Cherrygrove_Zigzagoon_Text_0:
+	.string "Zig!$"
+
+Cherrygrove_Rattata_Text_0:
+	.string "Rat!$"
+
+Cherrygrove_FriendlyTrader_Text_0:
+	.string "Hi! Has my Pokémon been helpful?$"
+
+Cherrygrove_FriendlyTrader_Text_1:
+	.string "Hello! Are you a new trainer per chance?\p"
+	.string "Listen, I received two exotic Pokémon\n"
+	.string "as a gift from my uncle in the Safari\l"
+	.string "Zone, but I can't keep both. \p"
+	.string "Would you be willing to take one of \n"
+	.string "them with you?\p"
+	.string "I'm sure either one would love to go on\n"
+	.string "an adventure with you!$"
+
+Cherrygrove_FriendlyTrader_Text_2:
+	.string "Zigzagoon$"
+
+Cherrygrove_FriendlyTrader_Text_3:
+	.string "Rattata$"
+
+Cherrygrove_FriendlyTrader_Text_4:
+	.string "No thanks$"
+
+Cherrygrove_FriendlyTrader_Text_5:
+	.string "Take good care of my {STR_VAR_1}!\p"
+	.string "Say hi to my uncle, Baoba if you are\n"
+	.string "ever visiting the Safari Zone!$"
+
+Cherrygrove_FriendlyTrader_Text_6:
+	.string "Oh... That's a shame...$"
+
+Cherrygrove_FriendlyTrader_Text_7:
+	.string "Hey! Can I ask you a favour? \p"
+	.string "Wait... You don't have any\n"
+	.string "Poké Balls...\p"
+	.string "Sorry,\n"
+	.string "I thought you were a trainer.$"

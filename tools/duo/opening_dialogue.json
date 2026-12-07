@@ -1,0 +1,536 @@
+[
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_Text_Sign",
+    "pages": [
+      [
+        "New Bark Town"
+      ],
+      [
+        "Two trainers. Three girls.",
+        "One new beginning."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_0",
+    "pages": [
+      [
+        "There you two are!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_2",
+    "pages": [
+      [
+        "Riko and Penny brought",
+        "both their people along!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_3",
+    "pages": [
+      [
+        "Walk together and let the",
+        "girls set the pace."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_4",
+    "pages": [
+      [
+        "Talk to your follower too.",
+        "Penny loves a check-in."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_5",
+    "pages": [
+      [
+        "A little warm-up first?"
+      ],
+      [
+        "I brought three Fidough.",
+        "Penny has a fan club!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_6",
+    "pages": [
+      [
+        "That was a lovely start!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_7",
+    "pages": [
+      [
+        "Win or lose, the girls",
+        "gave it their best."
+      ],
+      [
+        "All rested now! Your",
+        "partner can catch up here."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown",
+    "label": "NewBarkTown_EventScript_RivalBattle_Text_8",
+    "pages": [
+      [
+        "Elm needs your help.",
+        "Go see him at the lab."
+      ],
+      [
+        "Then meet in Cherrygrove.",
+        "I bet Bijuu is up ahead!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_Lab",
+    "label": "NewBarkTown_Lab_Text_ElmAccepted",
+    "pages": [
+      [
+        "Thanks! You two make a",
+        "wonderful research team."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_Lab",
+    "label": "NewBarkTown_Lab_Text_ElmMissionFromMrPokemon",
+    "pages": [
+      [
+        "Elm: Mr. Pokemon found",
+        "something unusual again."
+      ],
+      [
+        "Could you two visit him?",
+        "Go west to Cherrygrove,"
+      ],
+      [
+        "then north along Route 30.",
+        "His house is at the end."
+      ],
+      [
+        "A walk, a mystery, and",
+        "time with the girls!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_Lab",
+    "label": "NewBarkTown_Lab_Text_ElmChooseAPokemon",
+    "pages": [
+      [
+        "Choose a Pokemon from",
+        "the case for your team."
+      ],
+      [
+        "You and your partner can",
+        "pick different starters."
+      ],
+      [
+        "Riko and Penny will show",
+        "the newcomer the ropes!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_Lab",
+    "label": "NewBarkTown_Lab_Text_AideGivePotion",
+    "pages": [
+      [
+        "Potions for the road.",
+        "For your own team!"
+      ],
+      [
+        "Take breaks together.",
+        "The errand can wait."
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_Lab",
+    "label": "NewBarkTown_Lab_Text_AideSave",
+    "pages": [
+      [
+        "Keep your own adventure",
+        "record as you travel."
+      ],
+      [
+        "Your partner keeps theirs,",
+        "including their Badges."
+      ],
+      [
+        "Meet outside after a",
+        "battle or a long chat."
+      ],
+      [
+        "The girls will wait for",
+        "both their people!"
+      ]
+    ]
+  },
+  {
+    "map": "NewBarkTown_PlayersHouse_1F",
+    "label": "NewBarkTown_PlayersHouse_1F_Text_Family_Early",
+    "pages": [
+      [
+        "Mom: You two take care",
+        "of each other out there."
+      ],
+      [
+        "Riko will set the agenda.",
+        "Penny gets the sunny spot."
+      ],
+      [
+        "And if you find Bijuu,",
+        "tell her dinner is ready!"
+      ]
+    ]
+  },
+  {
+    "map": "Route29",
+    "label": "Route29_Text_Youngster",
+    "pages": [
+      [
+        "You two heading west?",
+        "Cherrygrove is that way."
+      ],
+      [
+        "If a team is tired, rest",
+        "before the next patch of"
+      ],
+      [
+        "grass. Taking a break",
+        "together counts as a plan!"
+      ]
+    ]
+  },
+  {
+    "map": "Route29",
+    "label": "Route29_Text_Lass",
+    "pages": [
+      [
+        "These ledges are one-way.",
+        "Hop south to head home."
+      ],
+      [
+        "If you get separated,",
+        "meet by the town sign."
+      ],
+      [
+        "Penny checked the route.",
+        "Very thorough. Very long."
+      ]
+    ]
+  },
+  {
+    "map": "CherrygroveCity",
+    "label": "CherrygroveCity_Text_GuideGentIntro",
+    "pages": [
+      [
+        "Two new travelers! And",
+        "such excellent company."
+      ],
+      [
+        "Would you like a little",
+        "tour before you head on?"
+      ]
+    ]
+  },
+  {
+    "map": "CherrygroveCity",
+    "label": "CherrygroveCity_Text_GuideGentPokecenter",
+    "pages": [
+      [
+        "This is a Pokemon Center.",
+        "Healing is always free."
+      ],
+      [
+        "A fine place to rest your",
+        "teams and meet up again."
+      ]
+    ]
+  },
+  {
+    "map": "CherrygroveCity",
+    "label": "CherrygroveCity_Text_GuideGentRoute30",
+    "pages": [
+      [
+        "Route 30 runs north.",
+        "Mr. Pokemon lives beyond."
+      ],
+      [
+        "A cat on Route 31 keeps",
+        "watching passing couples."
+      ],
+      [
+        "Cream fur. Dark ears.",
+        "Rather judgmental eyes."
+      ],
+      [
+        "Does that sound like",
+        "someone you two know?"
+      ]
+    ]
+  },
+  {
+    "map": "CherrygroveCity",
+    "label": "CherrygroveCity_Text_GuideGentDecline",
+    "pages": [
+      [
+        "Of course! Explore at",
+        "your own pace together."
+      ],
+      [
+        "Come back if either of",
+        "you would like directions."
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuSpotted",
+    "pages": [
+      [
+        "Those ears... Bijuu!"
+      ],
+      [
+        "She looks at both of you,",
+        "then trots up the path."
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuRun1",
+    "pages": [
+      [
+        "Bijuu looks back. Are both",
+        "her people following?"
+      ],
+      [
+        "Apparently this reunion",
+        "requires a little walk."
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuRun2",
+    "pages": [
+      [
+        "You catch up. Bijuu moves",
+        "just a little farther."
+      ],
+      [
+        "Riko has opinions about",
+        "who is leading this trip."
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuRun3",
+    "pages": [
+      [
+        "Bijuu stops at last.",
+        "Both her people made it."
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuAppears",
+    "pages": [
+      [
+        "Bijuu leans toward you.",
+        "Time to invite her along!"
+      ],
+      [
+        "Keep a Poke Ball ready.",
+        "Your partner recruits her"
+      ],
+      [
+        "for their own team, too.",
+        "No sister left behind!"
+      ]
+    ]
+  },
+  {
+    "map": "Route31",
+    "label": "Route31_Text_BijuuCaught",
+    "pages": [
+      [
+        "Bijuu found her people.",
+        "The trio is together!"
+      ],
+      [
+        "If your party was full,",
+        "she is waiting in the PC."
+      ],
+      [
+        "Meet your partner before",
+        "heading west to Violet."
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_Falkner_Intro",
+    "pages": [
+      [
+        "Falkner: Welcome, you two.",
+        "And the famous girls!"
+      ],
+      [
+        "Traveling together takes",
+        "patience and trust."
+      ],
+      [
+        "I test each trainer and",
+        "their own Pokemon team."
+      ],
+      [
+        "Cheer each other on.",
+        "Then face the sky!"
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_Falkner_WinLoss",
+    "pages": [
+      [
+        "Your girls trusted your",
+        "calls through that match."
+      ],
+      [
+        "Take your Zephyrbadge!"
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_Falkner_AfterFight",
+    "pages": [
+      [
+        "If your partner is still",
+        "battling, cheer them on."
+      ],
+      [
+        "They earn their own Badge.",
+        "Then meet outside."
+      ],
+      [
+        "Penny can watch the birds",
+        "while you plan your route."
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_BirdKeeperRod_Seen",
+    "pages": [
+      [
+        "Two travelers, one road!",
+        "Show me your own team."
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_BirdKeeperRod_After",
+    "pages": [
+      [
+        "Falkner is just ahead.",
+        "Rest at the Center first"
+      ],
+      [
+        "if you need to. A good",
+        "partner can wait!"
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_BirdKeeperAbe_Seen",
+    "pages": [
+      [
+        "Your partner can cheer.",
+        "Your team takes the test!"
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_BirdKeeperAbe_After",
+    "pages": [
+      [
+        "Well done! Compare notes",
+        "before you face Falkner."
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_GymGuide_Intro",
+    "pages": [
+      [
+        "Welcome, you two! Each",
+        "trainer earns a Badge."
+      ],
+      [
+        "Falkner has three birds.",
+        "His ace holds an Oran"
+      ],
+      [
+        "Berry and knows Mud-Slap.",
+        "Expect a little healing"
+      ],
+      [
+        "and lowered accuracy.",
+        "Electric or Rock moves"
+      ],
+      [
+        "help, but healthy teams",
+        "and good switches help."
+      ],
+      [
+        "Visit the Pokemon Academy",
+        "if you want more advice."
+      ]
+    ]
+  },
+  {
+    "map": "VioletCity_Gym",
+    "label": "VioletGym_Text_GymGuide_Win",
+    "pages": [
+      [
+        "A Badge for your own",
+        "record, a memory for two."
+      ],
+      [
+        "Meet outside when your",
+        "partner is ready!"
+      ]
+    ]
+  }
+]

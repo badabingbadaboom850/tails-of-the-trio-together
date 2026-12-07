@@ -336,8 +336,8 @@ NewBarkTown_Text_Silver2:
 
 NewBarkTown_Text_Sign:
 	.string "New Bark Town\p"
-	.string "The Town Where the Winds of\n"
-	.string "a New Beginning Blow$"
+	.string "Two trainers. Three girls.\n"
+	.string "One new beginning.$"
 
 NewBarkTown_EventScript_PlayersHouseMailbox::
 	lockall
@@ -422,36 +422,29 @@ script NewBarkTown_EventScript_RivalBattle {
     applymovement(LOCALID_NEWBARK_RIVAL, moves(face_left))
     waitmovement(0)
 	createfieldmugshotrival
-    msgbox("{PLAYER}!")
+    msgbox("There you two are!")
 	applymovement(OBJ_EVENT_ID_FOLLOWER, moves(walk_fast_left, face_right, exit_pokeball, set_visible))
 	playse(SE_BALL_OPEN)
 	waitmovement(0)
     bufferleadmonspeciesname(STR_VAR_1)
     msgbox("So you picked...
             a {STR_VAR_1}!")
-    msgbox("That's a cute Pokémon you have!")
-    msgbox("When you walk with it, it'll become
-            more friendly!")
-    msgbox("You should turn around and talk to it
-            sometimes, too.")
-    msgbox("Hey, why don't we have a battle?
-            That's what trainers usually do when
-            they meet!")
+    msgbox("Riko and Penny brought\nboth their people along!")
+    msgbox("Walk together and let the\ngirls set the pace.")
+    msgbox("Talk to your follower too.\nPenny loves a check-in.")
+    msgbox("A little warm-up first?\pI brought three Fidough.\nPenny has a fan club!")
     setflag(FLAG_NO_WHITEOUT)
     checkplayergender
     if (var(VAR_RESULT) == MALE) {
-        trainerbattle_no_intro(TRAINER_RIVALCRYSTAL1, "You did really well, {PLAYER}!")
+        trainerbattle_no_intro(TRAINER_RIVALCRYSTAL1, "That was a lovely start!")
     } else {
-        trainerbattle_no_intro(TRAINER_RIVALGOLD1, "You did really well, {PLAYER}!")
+        trainerbattle_no_intro(TRAINER_RIVALGOLD1, "That was a lovely start!")
     }
     clearflag(FLAG_NO_WHITEOUT)
     special(HealPlayerParty)
 	createfieldmugshotrival
-    msgbox("That was really fun, and both of our
-            Pokémon did their best!")
-    msgbox("You got a task from Elm right?
-            I'll leave you to it then.
-            See ya!")
+    msgbox("Win or lose, the girls\ngave it their best.\pAll rested now! Your\npartner can catch up here.")
+    msgbox("Elm needs your help.\nGo see him at the lab.\pThen meet in Cherrygrove.\nI bet Bijuu is up ahead!")
 	removefieldmugshot
     closemessage
     applymovement(LOCALID_NEWBARK_RIVAL, moves(walk_down*6))
